@@ -1,5 +1,6 @@
 
 
+
 # Output of source code compilation.
 # For example Bonita includes helper Groovy classes such as BonitaUsers (with for example getProcessInstanceInitiator method).
 # Sources (e.g. BonitaUsers.groovy) are located in src-providedGroovy folder and build result (e.g. BonitaUsers.class) is located in bin folder.
@@ -69,3 +70,12 @@
 # IntelliJ Gradle integration configuration.
 **/.idea/**/gradle.xml
 
+
+
+!/.settings
+/.settings/**
+!/.settings/org.bonitasoft.studio.common.repository.prefs
+!/.settings/org.bonitasoft.studio.common.repository/
+!/.settings/org.bonitasoft.studio.common.repository/uib/
+!/app/
+!/app/web_applications/

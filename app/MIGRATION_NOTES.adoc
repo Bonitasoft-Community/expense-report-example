@@ -1,3 +1,12 @@
+== Migration notes (June 25, 2026, 10:53:34 AM CEST)
+
+=== Updates
+
+* `app/.gitignore` file has been updated.
+* Bonita project parent has been updated from `9.0.0` to `11.0.0`.
+* Required Java version updated to `17`. Make sure that your third party dependencies are compliant with Java 17.
+* Bonita Admin Application has been upgraded to Enterprise edition.
+
 == Migration notes (October 11, 2023 at 4:58:48 PM CEST)
 
 === Additions

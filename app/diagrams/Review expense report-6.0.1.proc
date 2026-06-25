@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:connectorconfiguration="http://www.bonitasoft.org/model/connector/configuration" xmlns:decision="http://www.bonitasoft.org/ns/bpm/process/decision" xmlns:expression="http://www.bonitasoft.org/ns/bpm/expression" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:process="http://www.bonitasoft.org/ns/bpm/process">
-  <process:MainProcess xmi:id="_Pab1kOqrEemVR-MSSwBHSg" name="Review expense report" version="6.0.1" bonitaModelVersion="8">
+  <process:MainProcess xmi:id="_Pab1kOqrEemVR-MSSwBHSg" name="Review expense report" version="6.0.1" bonitaModelVersion="9">
     <elements xmi:type="process:Pool" xmi:id="_Pab1keqrEemVR-MSSwBHSg" name="Review expense report" version="6.0.1">
       <elements xmi:type="process:Lane" xmi:id="_Pab1kuqrEemVR-MSSwBHSg" name="Manager lane" actor="_a9EyUOqrEemVR-MSSwBHSg">
         <elements xmi:type="process:StartEvent" xmi:id="_Pab1k-qrEemVR-MSSwBHSg" name="Start" outgoing="_bZF_8OqrEemVR-MSSwBHSg">
@@ -74,7 +74,7 @@
         </elements>
         <elements xmi:type="process:TextAnnotation" xmi:id="_DiMm0OqsEemVR-MSSwBHSg" text="Process is start using a call activity in expense report creation or modification process"/>
         <filters xmi:type="process:ActorFilter" xmi:id="_CnsQ8OqtEemVR-MSSwBHSg" documentation="The manager of the user who submit the expense report" name="Manager of expense report author" definitionId="bonita-actorfilter-user-manager" definitionVersion="1.0.0">
-          <configuration xmi:type="connectorconfiguration:ConnectorConfiguration" xmi:id="_CnsQ8eqtEemVR-MSSwBHSg" definitionId="bonita-actorfilter-user-manager" version="1.0.0" modelVersion="8">
+          <configuration xmi:type="connectorconfiguration:ConnectorConfiguration" xmi:id="_CnsQ8eqtEemVR-MSSwBHSg" definitionId="bonita-actorfilter-user-manager" version="1.0.0" modelVersion="9">
             <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_CnsQ8uqtEemVR-MSSwBHSg" key="userId">
               <expression xmi:type="expression:Expression" xmi:id="_CnsQ8-qtEemVR-MSSwBHSg" name="expenseReport - ExpenseReport#getCreatedBy" content="expenseReport.getCreatedBy()" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Long" returnTypeFixed="true">
                 <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_CnsQ9OqtEemVR-MSSwBHSg" name="expenseReport" dataType="_Pab1xOqrEemVR-MSSwBHSg" className="com.company.model.ExpenseReport"/>

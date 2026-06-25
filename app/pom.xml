@@ -11,8 +11,8 @@
   <description>Official Expense Report Process example for Bonita</description>
   <dependencies>
     <dependency>
-      <groupId>org.bonitasoft.engine</groupId>
-      <artifactId>bonita-common</artifactId>
+      <groupId>com.bonitasoft.engine</groupId>
+      <artifactId>bonita-common-sp</artifactId>
       <scope>provided</scope>
     </dependency>
     <dependency>
@@ -94,8 +94,8 @@
       <scope>provided</scope>
     </dependency>
     <dependency>
-      <groupId>org.bonitasoft.web.application</groupId>
-      <artifactId>bonita-admin-application</artifactId>
+      <groupId>com.bonitasoft.web.application</groupId>
+      <artifactId>bonita-admin-application-sp</artifactId>
       <type>zip</type>
       <classifier>application</classifier>
       <scope>compile</scope>
@@ -194,7 +194,7 @@
             <artifactId>maven-dependency-plugin</artifactId>
             <executions>
               <execution>
-                <id>prepare-bundle</id>
+                <id>prepare-bundle-enterprise</id>
                 <goals>
                   <goal>unpack</goal>
                 </goals>
@@ -217,7 +217,7 @@
             <artifactId>maven-assembly-plugin</artifactId>
             <executions>
               <execution>
-                <id>bundle-archive</id>
+                <id>bundle-archive-enterprise</id>
                 <goals>
                   <goal>single</goal>
                 </goals>
@@ -257,6 +257,9 @@
           </plugin>
         </plugins>
       </build>
+      <properties>
+        <docker.baseImageRepository>bonitasoft.jfrog.io/docker/bonita-subscription</docker.baseImageRepository>
+      </properties>
     </profile>
   </profiles>
 </project>

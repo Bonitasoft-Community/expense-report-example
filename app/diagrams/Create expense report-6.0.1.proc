@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:connectorconfiguration="http://www.bonitasoft.org/model/connector/configuration" xmlns:decision="http://www.bonitasoft.org/ns/bpm/process/decision" xmlns:expression="http://www.bonitasoft.org/ns/bpm/expression" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:process="http://www.bonitasoft.org/ns/bpm/process">
-  <process:MainProcess xmi:id="_DSpZ8O_DEeeqC8gnsZzn2Q" name="Create expense report" version="6.0.1" bonitaModelVersion="8">
+  <process:MainProcess xmi:id="_DSpZ8O_DEeeqC8gnsZzn2Q" name="Create expense report" version="6.0.1" bonitaModelVersion="9">
     <elements xmi:type="process:Pool" xmi:id="_DSqBAO_DEeeqC8gnsZzn2Q" documentation="This process allow an employee to submit an expense report. Information are stored in the business variable &quot;report&quot;. Report will be reviewed by manager of the employee. If report is rejected, employee can start another process to edit and resubmit it." name="Create expense report" version="6.0.1">
       <elements xmi:type="process:Lane" xmi:id="_DSqBAe_DEeeqC8gnsZzn2Q" name="Employee lane" actor="_DSqBeu_DEeeqC8gnsZzn2Q">
         <elements xmi:type="process:StartEvent" xmi:id="_DSqBAu_DEeeqC8gnsZzn2Q" name="Fill report" outgoing="_DSqBau_DEeeqC8gnsZzn2Q">
@@ -33,7 +33,7 @@
           <stepSummary xmi:type="expression:Expression" xmi:id="_2XEewuqqEemfe-qAZIUi1w" name="" content="" returnTypeFixed="true"/>
         </elements>
         <filters xmi:type="process:ActorFilter" xmi:id="_Nb2MwOBJEemZQPyPcJEEEA" documentation="Assign the tasks to the manager of the employee who submitted the expense report." name="Manager of the employee" definitionId="bonita-actorfilter-initiator-manager" definitionVersion="1.0">
-          <configuration xmi:type="connectorconfiguration:ConnectorConfiguration" xmi:id="_Nb2MweBJEemZQPyPcJEEEA" definitionId="bonita-actorfilter-initiator-manager" version="1.0" modelVersion="8">
+          <configuration xmi:type="connectorconfiguration:ConnectorConfiguration" xmi:id="_Nb2MweBJEemZQPyPcJEEEA" definitionId="bonita-actorfilter-initiator-manager" version="1.0" modelVersion="9">
             <parameters xmi:type="connectorconfiguration:ConnectorParameter" xmi:id="_Nb2MwuBJEemZQPyPcJEEEA" key="autoAssign">
               <expression xmi:type="expression:Expression" xmi:id="_Nb2Mw-BJEemZQPyPcJEEEA" name="true" content="true" returnType="java.lang.Boolean" returnTypeFixed="true"/>
             </parameters>
